@@ -1,0 +1,20 @@
+{
+  "function": "VectorRescaleIntensityImageFilter",
+  "N": 100,
+  "full_output_components": 2097152,
+  "complete_outputs_checked": {
+    "cpu": 102,
+    "off": 102,
+    "on": 102,
+    "reference": 1
+  },
+  "max_abs_vs_independent": {
+    "cpu": 0.0,
+    "off": 0.0,
+    "on": 0.0,
+    "reference": 0.0
+  },
+  "unrounded_original_Double_reference_error": 0.0,
+  "issues_retained": [],
+  "independent_correctness_passed": true
+}

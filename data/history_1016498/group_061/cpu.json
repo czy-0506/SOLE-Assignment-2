@@ -1,0 +1,68 @@
+{
+  "schema_version": 7,
+  "function": "VectorRescaleIntensityImageFilter",
+  "source_fingerprint": "ed9359deaaa549125c6293548207758fc8f06b0d0287551caff366fb5dd1ad40",
+  "native_parameter_print": "",
+  "storage_type": "float32",
+  "backend": "CPU",
+  "build_mixed": false,
+  "driver_radius": 0,
+  "parameters": {
+    "arm_cpp_configuration": "auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);",
+    "configuration_correction": "Complete original vector rescaling with parallel maximum-norm reduction; OFF retains original FP64 arithmetic, ON uses FP32 local norm/max and retains FP64 scale and final mapping",
+    "input_kind": "nonconstant_vector_png_and_half_png",
+    "precision_policy": "float32_float64"
+  },
+  "samples": [
+    4.614837
+  ],
+  "mean_ms": 4.614837,
+  "shape": [
+    1024,
+    1024
+  ],
+  "output_kind": "numeric",
+  "kernel_names": [],
+  "launch_counts": [],
+  "reference_output_projected_to_float": false,
+  "output_components": 2097152,
+  "output_finite": true,
+  "threads": 4,
+  "warmups": 2,
+  "runs": 1,
+  "median_ms": 4.614837,
+  "sample_cv": 0,
+  "status": "VALID",
+  "mode": "cpu",
+  "round": 61,
+  "output": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_061/cpu.f64",
+  "output_sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+  "log": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_061/cpu.log",
+  "log_sha256": "c1b3a2db2522bcbc70c93b5a42f53baa6386a54ec45d7e772b287922dbbf6759",
+  "trace": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_061/cpu.hiprtc.jsonl",
+  "case_id": "5f11561a09ec1ed5cc8cb39201714cc693bb1daf0f829723a3b868f2caadb28a",
+  "output_storage": {
+    "kind": "lossless_hardlink_after_fresh_compute",
+    "canonical": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/output_store/94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19.f64",
+    "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19"
+  },
+  "revision": "R9",
+  "node": "f11r1n12",
+  "gpu_visibility": {
+    "SLURM_JOB_GPUS": "0",
+    "ROCR_VISIBLE_DEVICES": "0",
+    "HIP_VISIBLE_DEVICES": "0",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "resident_process": {
+    "pid": 1281600,
+    "mode": "cpu",
+    "group_ordinal": 63,
+    "native_group_completed": true,
+    "process_exit_code": null,
+    "session_log": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/cpu_session.log",
+    "initialization_seconds": 0.5593982529826462,
+    "program_registry": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/cpu_program_registry.hiprtc.jsonl",
+    "contract": "R9_RESIDENT_FRESH_SINGLE_V1"
+  }
+}

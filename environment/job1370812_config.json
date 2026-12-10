@@ -1,0 +1,67 @@
+{
+  "measured_job": "1370812",
+  "plan_original_sha256": "2c51b48d1b2b0b93933f5abd544cd3d4a0710dd6abee18a5460bb4b81984fe93",
+  "case": {
+    "function": "VectorRescaleIntensityImageFilter",
+    "module": "Filtering/ImageIntensity",
+    "operator": "VectorRescaleIntensityImageFilter",
+    "arm_bench": "",
+    "arm_kind": "",
+    "arm_mixed": true,
+    "arm_delivery": false,
+    "profile": "dcu_complex_fixture_v5",
+    "adapter_family": "configured_complex_fixture",
+    "parameters": {
+      "arm_cpp_configuration": "auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);",
+      "input_kind": "nonconstant_vector_png_and_half_png",
+      "precision_policy": "float32_float64",
+      "configuration_correction": "Complete original vector rescaling with parallel maximum-norm reduction; OFF retains original FP64 arithmetic, ON uses FP32 local norm/max and retains FP64 scale and final mapping"
+    },
+    "input_files": [
+      {
+        "path": "BrainProtonDensity1024.png",
+        "sha256": "d65771b493ed57741a40f829ffad2df981bc579206feab8deccdbc41cc1c7a1e",
+        "source": "testdata/images/BrainProtonDensity1024.png"
+      }
+    ],
+    "expected_shape": [
+      1024,
+      1024
+    ],
+    "warmups": 1,
+    "runs": 3,
+    "reference_source": "送测/src/precision_fill_construct3.inc",
+    "reference_sha256": "430fcb90e3459dd1c06e3d81a3a673f604ec694f7a2f3473e5890b9963021f78",
+    "reference_note": "",
+    "coverage_note": "native adapter must preserve actual ARM object/registration/complex setup",
+    "ARM_reference_warmups": 1,
+    "ARM_reference_runs": 3,
+    "pinned_reference_arm_delivery": false
+  },
+  "new_run_sampling": {
+    "function": "VectorRescaleIntensityImageFilter",
+    "gpu_samples": 3,
+    "cpu_samples": 3,
+    "prior_gpu_slower_ms": 2.9301721333333335,
+    "prior_cpu_ms": 5.073983933333333
+  },
+  "build_fingerprint": "7f473e0a601a0f5848c527e9b747fe5f675705e6704d9746a8a0cb352dfd07bd",
+  "source_runner_binding": {
+    "<PROJECT>/DCU_once_584/once584.py": "bdaa6558f7077d7846b406f9de5eb9ceb1b00bb15a979781b2aa3bc98d03ab8a",
+    "<PROJECT>/DCU_once_584/run_584_once.sh": "c1c388b571cb32fd136b0141ba01cce2339c12aa90e33f19424afd948e7aad8f"
+  },
+  "native_binary_binding": {
+    "<PROJECT>/R9_candidate_dcu500/build-off/cpu_reference_bench": "ed8e9d74ea9c28bf562a5201a830b45f2de88336160649f88da36e20dbe72234",
+    "<PROJECT>/R9_candidate_dcu500/build-off/dcu_off_on_bench": "9569c3b0360b93b249bc5ee2b7a4445a1e49991a482d08e74f7a8cf28585268e",
+    "<PROJECT>/R9_candidate_dcu500/build-off/libitk_precision_kernels_v7.so": "eeba6df30e886692cba8c15016e18e2a156bd5a491ac249060141e9ad6cd5f6e",
+    "<PROJECT>/R9_candidate_dcu500/build-on/dcu_off_on_bench": "9fa7a8816f18affa84ed85e3db2ef25470a1517eae135f95313369a240fc874e",
+    "<PROJECT>/R9_candidate_dcu500/build-on/libitk_precision_kernels_v7.so": "f1d14da629ada4aa7db9e0a8a71265a171b5e14fa28ceb4347c5e3f633b0c8f4"
+  },
+  "platform_baseline": {
+    "dtk": "24.04.3",
+    "python_production": "3.12",
+    "cpu_threads": 4,
+    "release_flags": "-O3 -DNDEBUG",
+    "r9_target_flag": "-fno-fast-math"
+  }
+}

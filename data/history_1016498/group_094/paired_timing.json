@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "sample_order": [
+    "on",
+    "off"
+  ],
+  "events": [
+    {
+      "mode": "on",
+      "stage": "V7_PAIR on READY",
+      "observed_monotonic_ns": 1695995021520371
+    },
+    {
+      "mode": "off",
+      "stage": "V7_PAIR off READY",
+      "observed_monotonic_ns": 1695995021525401
+    },
+    {
+      "mode": "on",
+      "stage": "V7_PAIR on WARM",
+      "observed_monotonic_ns": 1695995027214013
+    },
+    {
+      "mode": "off",
+      "stage": "V7_PAIR off WARM",
+      "observed_monotonic_ns": 1695995038588667
+    },
+    {
+      "mode": "on",
+      "stage": "V7_PAIR on SAMPLE 1",
+      "observed_monotonic_ns": 1695995089082145
+    },
+    {
+      "mode": "off",
+      "stage": "V7_PAIR off SAMPLE 1",
+      "observed_monotonic_ns": 1695995143642492
+    }
+  ],
+  "paired_samples": 1,
+  "native_exit_codes": {
+    "off": null,
+    "on": null
+  },
+  "native_group_exit_codes": {
+    "off": 0,
+    "on": 0
+  },
+  "resident_processes": {
+    "off": {
+      "pid": 1281618,
+      "mode": "off",
+      "group_ordinal": 96,
+      "native_group_completed": true,
+      "process_exit_code": null,
+      "session_log": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/off_session.log",
+      "initialization_seconds": 0.6099428089801222,
+      "program_registry": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/off_program_registry.hiprtc.jsonl",
+      "contract": "R9_RESIDENT_FRESH_SINGLE_V1"
+    },
+    "on": {
+      "pid": 1281661,
+      "mode": "on",
+      "group_ordinal": 96,
+      "native_group_completed": true,
+      "process_exit_code": null,
+      "session_log": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/on_session.log",
+      "initialization_seconds": 0.5892393661197275,
+      "program_registry": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/on_program_registry.hiprtc.jsonl",
+      "contract": "R9_RESIDENT_FRESH_SINGLE_V1"
+    }
+  },
+  "warmups_serialized": true,
+  "finalization_after_all_samples": true,
+  "preparation_protocol": "native_fresh_recompute_before_each_formal_sample",
+  "program_source_storage": "same_process_HIPRTC_registry_snapshot_bound_by_each_timed_FNV",
+  "hardware": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_094/paired_hardware.json",
+  "hardware_sha256": "2c068635d1b0ec7a164c4aa58f0d398804c558a63336ef4075ff4adaba12d9ab",
+  "round": 94,
+  "function": "VectorRescaleIntensityImageFilter",
+  "node": "f11r1n12",
+  "completed_utc": "2026-11-02T06:54:39.434712+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "node": "a02r1n03",
+  "device_pci_bus_id": "0000:36:00.0",
+  "gpu_visibility": {
+    "SLURM_JOB_GPUS": "1,2,3,4",
+    "ROCR_VISIBLE_DEVICES": "0",
+    "HIP_VISIBLE_DEVICES": "0",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "cpu_affinity": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "slurm_job_id": "1370812",
+  "array_task": null
+}

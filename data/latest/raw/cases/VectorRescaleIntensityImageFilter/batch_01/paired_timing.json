@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "sample_order": [
+    "off",
+    "on",
+    "on",
+    "off",
+    "off",
+    "on"
+  ],
+  "events": [
+    {
+      "mode": "off",
+      "stage": "READY",
+      "observed_monotonic_ns": 1130975769305825
+    },
+    {
+      "mode": "on",
+      "stage": "READY",
+      "observed_monotonic_ns": 1130975773950483
+    },
+    {
+      "mode": "off",
+      "stage": "WARM",
+      "observed_monotonic_ns": 1130977435302477
+    },
+    {
+      "mode": "on",
+      "stage": "WARM",
+      "observed_monotonic_ns": 1130979153226829
+    },
+    {
+      "mode": "off",
+      "stage": "SAMPLE 1",
+      "observed_monotonic_ns": 1130979206495878
+    },
+    {
+      "mode": "on",
+      "stage": "SAMPLE 1",
+      "observed_monotonic_ns": 1130979257244931
+    },
+    {
+      "mode": "on",
+      "stage": "SAMPLE 2",
+      "observed_monotonic_ns": 1130979307677093
+    },
+    {
+      "mode": "off",
+      "stage": "SAMPLE 2",
+      "observed_monotonic_ns": 1130979361044912
+    },
+    {
+      "mode": "off",
+      "stage": "SAMPLE 3",
+      "observed_monotonic_ns": 1130979416888396
+    },
+    {
+      "mode": "on",
+      "stage": "SAMPLE 3",
+      "observed_monotonic_ns": 1130979467535149
+    }
+  ],
+  "paired_samples": 3,
+  "native_exit_codes": {
+    "off": 0,
+    "on": 0
+  },
+  "warmups_serialized": true,
+  "finalization_after_all_samples": true,
+  "preparation_protocol": "native_fresh_recompute_before_each_formal_sample",
+  "function": "VectorRescaleIntensityImageFilter",
+  "whole_round": 1,
+  "utc": "2026-12-07T13:22:48.544383+00:00"
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": 7,
+  "function": "VectorRescaleIntensityImageFilter",
+  "source_fingerprint": "ed9359deaaa549125c6293548207758fc8f06b0d0287551caff366fb5dd1ad40",
+  "native_parameter_print": "",
+  "storage_type": "float32",
+  "backend": "HIP",
+  "build_mixed": true,
+  "driver_radius": 0,
+  "parameters": {
+    "arm_cpp_configuration": "auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);",
+    "configuration_correction": "Complete original vector rescaling with parallel maximum-norm reduction; OFF retains original FP64 arithmetic, ON uses FP32 local norm/max and retains FP64 scale and final mapping",
+    "input_kind": "nonconstant_vector_png_and_half_png",
+    "precision_policy": "float32_float64"
+  },
+  "samples": [
+    0.389866
+  ],
+  "sample_started_ns": [
+    1695927871174560
+  ],
+  "sample_finished_ns": [
+    1695927871564426
+  ],
+  "preparation_protocol": "native_fresh_recompute_before_each_formal_sample",
+  "preparation_started_ns": [
+    1695927820879198
+  ],
+  "preparation_finished_ns": [
+    1695927871170310
+  ],
+  "preparation_launch_counts": [
+    369
+  ],
+  "preparation_compile_counts": [
+    0
+  ],
+  "preparation_recomputations": [
+    123
+  ],
+  "preparation_min_wall_ms": 50,
+  "preparation_runs": 1,
+  "total_untimed_recomputations": 125,
+  "native_allowed_cpus_before_pin": [
+    0
+  ],
+  "native_main_cpu": 0,
+  "timed_cpu_ids": [
+    0
+  ],
+  "pair_slot": "on",
+  "paired_interleaving": true,
+  "timed_update_and_sync_ms": [
+    0.200453
+  ],
+  "timed_download_and_sync_ms": [
+    0.188043
+  ],
+  "timed_initial_sync_and_invalidation_ms": [
+    0.00109
+  ],
+  "mean_ms": 0.389866,
+  "shape": [
+    1024,
+    1024
+  ],
+  "output_kind": "numeric",
+  "storage_policy_trace": [],
+  "branch_trace": [
+    {
+      "source_fnv": "e35a309929765f01",
+      "entry": "VectorRescaleFindFactor",
+      "values": {},
+      "launches": 1
+    },
+    {
+      "source_fnv": "e35a309929765f01",
+      "entry": "R9VectorRescaleFinalize",
+      "values": {},
+      "launches": 1
+    },
+    {
+      "source_fnv": "e35a309929765f01",
+      "entry": "VectorRescaleApplyV7Vector4",
+      "values": {},
+      "launches": 1
+    }
+  ],
+  "kernel_names": [
+    "VectorRescaleFindFactor",
+    "R9VectorRescaleFinalize",
+    "VectorRescaleApplyV7Vector4"
+  ],
+  "launch_counts": [
+    3
+  ],
+  "timed_compile_counts": [
+    0
+  ],
+  "timed_trace_cold_binding_counts": [
+    0
+  ],
+  "timed_name_capacity_growth_counts": [
+    0
+  ],
+  "evidence_preparation_protocol": "zero_count_binding_and_name_capacity_preparation",
+  "output_components": 2097152,
+  "output_finite": true,
+  "threads": 4,
+  "warmups": 2,
+  "runs": 1,
+  "device": "BW",
+  "device_pci_bus_id": "0000:09:00.0",
+  "driver_version": 50724405,
+  "runtime_version": 50724405,
+  "median_ms": 0.389866,
+  "sample_cv": 0,
+  "status": "VALID",
+  "mode": "on",
+  "round": 9,
+  "output": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_009/on.f64",
+  "output_sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+  "log": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_009/on.log",
+  "log_sha256": "a30eae9f501ed28cb1770e37b641119a2db6592663449ff86a33dea235cbd9e1",
+  "trace": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_009/on.hiprtc.jsonl",
+  "case_id": "5f11561a09ec1ed5cc8cb39201714cc693bb1daf0f829723a3b868f2caadb28a",
+  "revision": "R9",
+  "node": "f11r1n12",
+  "paired_timing": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/group_009/paired_timing.json",
+  "paired_timing_sha256": "47b33b055aaa4b3cfc347e60b4aae45f02630777599d02c4d2dc292d425ae5e8",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "gpu_visibility": {
+    "SLURM_JOB_GPUS": "0",
+    "ROCR_VISIBLE_DEVICES": "0",
+    "HIP_VISIBLE_DEVICES": "0",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "output_storage": {
+    "kind": "lossless_hardlink_after_fresh_compute",
+    "canonical": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/output_store/94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19.f64",
+    "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19"
+  },
+  "resident_process": {
+    "pid": 1281661,
+    "mode": "on",
+    "group_ordinal": 11,
+    "native_group_completed": true,
+    "process_exit_code": null,
+    "session_log": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/on_session.log",
+    "initialization_seconds": 0.5892393661197275,
+    "program_registry": "<YYB>/results/R9_refine_adaptive_20261102_145259_382958/cases/VectorRescaleIntensityImageFilter/native_sessions/on_program_registry.hiprtc.jsonl",
+    "contract": "R9_RESIDENT_FRESH_SINGLE_V1"
+  },
+  "program_registry_snapshot_sha256": "9e566fe3825762c63e236db4e7489c260cbcd16381020c001670d44c8aa47362"
+}

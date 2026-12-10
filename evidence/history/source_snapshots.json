@@ -1,0 +1,58 @@
+[
+  {
+    "snapshot": "work/hip_source_readonly",
+    "file": "Modules/Filtering/HipImageIntensity/include/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "4956bbfd09bddd04a5710fdda3963118a73347a729e1e0ec257fc44a7a50ba63",
+    "precision_macro": false,
+    "on_second_stage": false
+  },
+  {
+    "snapshot": "work/core4_original_sources",
+    "file": "Modules/Filtering/HipImageIntensity/include/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "4956bbfd09bddd04a5710fdda3963118a73347a729e1e0ec257fc44a7a50ba63",
+    "precision_macro": false,
+    "on_second_stage": false
+  },
+  {
+    "snapshot": "work/R9_continuous_20261101/reference_reduction/R9",
+    "file": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "a0d0371a6fcdfed4a468599670a12d9279e7de729fbcc67fd999d4db286fff4f",
+    "precision_macro": true,
+    "on_second_stage": false
+  },
+  {
+    "snapshot": "work/DCU500_20261104/baseline",
+    "file": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+    "precision_macro": true,
+    "on_second_stage": true
+  },
+  {
+    "snapshot": "work/DCU500_20261104/candidate",
+    "file": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+    "precision_macro": true,
+    "on_second_stage": true
+  },
+  {
+    "snapshot": "work/DCU500_execute_20261106/candidate",
+    "file": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+    "precision_macro": true,
+    "on_second_stage": true
+  },
+  {
+    "snapshot": "work/MIX330_20261110/readset/R9_candidate_dcu500",
+    "file": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "56ae7dc97070bbefd3ae8924bf0a90142a51662c4cbd640e32191d7a2b8d1913",
+    "precision_macro": true,
+    "on_second_stage": true
+  },
+  {
+    "snapshot": "work/L8_VectorRescale_Optimization/archive_evidence/payload/R9_candidate_dcu500",
+    "file": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+    "sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+    "precision_macro": true,
+    "on_second_stage": true
+  }
+]

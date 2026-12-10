@@ -1,0 +1,43 @@
+{
+  "function": "VectorRescaleIntensityImageFilter",
+  "module": "Filtering/ImageIntensity",
+  "case_id": "5f11561a09ec1ed5cc8cb39201714cc693bb1daf0f829723a3b868f2caadb28a",
+  "whole_round": 1,
+  "planned_gpu_samples": 3,
+  "planned_cpu_samples": 3,
+  "reference_approved": true,
+  "source_mixed_implemented": true,
+  "source_dcu_implemented": true,
+  "actual_gpu_samples": 3,
+  "actual_cpu_samples": 3,
+  "gpu_complete": true,
+  "cpu_ms": 5.195057666666666,
+  "off_ms": 2.9298306666666667,
+  "on_ms": 0.3125483333333333,
+  "mixed_speedup": 9.374008286718322,
+  "dcu_speedup": 1.7731597002420616,
+  "max_abs_on_off": 0.0,
+  "candidate_cpu_off_max_abs": 2.973090151847657e-08,
+  "candidate_cpu_on_max_abs": 2.973090151847657e-08,
+  "cpu_off_max_abs": 2.973090151847657e-08,
+  "cpu_on_max_abs": 2.973090151847657e-08,
+  "mixed_effective": true,
+  "error_ok": true,
+  "qualified": true,
+  "engineering_qualified": true,
+  "off_samples_ms": [
+    2.931928,
+    2.928167,
+    2.929397
+  ],
+  "off_cv": 0.0005344144248799306,
+  "on_samples_ms": [
+    0.345642,
+    0.295931,
+    0.296072
+  ],
+  "on_cv": 0.07487106606406838,
+  "status": "MEASURED",
+  "reason": "",
+  "near_one": false
+}

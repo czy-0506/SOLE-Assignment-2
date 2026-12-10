@@ -1,0 +1,14 @@
+{
+  "bytes": 10506483,
+  "sha256": "4b50a6036f3b51aa55ea079e489b2bda0869f797a7a172956696a8ca2a6a118c",
+  "job": "1016498",
+  "accounting": [
+    "1016102|COMPLETED|0:0|2026-11-02T14:13:19|2026-11-02T14:13:21|2026-11-02T14:53:02|00:39:41",
+    "1016498|COMPLETED|0:0|2026-11-02T14:53:02|2026-11-02T14:53:03|2026-11-02T14:56:50|00:03:47"
+  ],
+  "raw_outputs_and_per_group_evidence_included": true,
+  "old_R9_results_preserved": true,
+  "full584_submitted": false,
+  "archive_filename": "Rescale_R9_refine_adaptive_20261102_145259_382958_完整证据.tgz",
+  "source_fingerprint": "ed9359deaaa549125c6293548207758fc8f06b0d0287551caff366fb5dd1ad40"
+}

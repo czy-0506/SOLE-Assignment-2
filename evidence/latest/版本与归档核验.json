@@ -1,0 +1,233 @@
+{
+  "raw_result_on_server": "<PROJECT>/DCU_once_584/results/once584_20261207_205738_8bed2a",
+  "job": "1370812",
+  "completion_china_time": "2026-12-07 22:23:28",
+  "source_fingerprint": "7f473e0a601a0f5848c527e9b747fe5f675705e6704d9746a8a0cb352dfd07bd",
+  "case_id": "5f11561a09ec1ed5cc8cb39201714cc693bb1daf0f829723a3b868f2caadb28a",
+  "git": [
+    {
+      "path": "<PROJECT>",
+      "head": {
+        "rc": 128,
+        "text": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set)."
+      }
+    },
+    {
+      "path": "<PROJECT>/InsightToolkit-5.4.3",
+      "head": {
+        "rc": 0,
+        "text": "<PROJECT>/InsightToolkit-5.4.3\nc0880fec8e2589e0899573f409af9c085655420d"
+      },
+      "branch": {
+        "rc": 0,
+        "text": "main"
+      },
+      "status": {
+        "rc": null,
+        "text": "TimeoutExpired"
+      },
+      "history": {
+        "rc": 0,
+        "text": "2d6e56ae37a445a5ac130f70aeceb0fcc24a6a25|2026-07-14|cjkzbl|Migrate HIP backend and remove generated build tree\n835fa75139cb99cdd60f0c999a13d28b786f9cc5|2026-04-01|cjkzbl|Initial commit"
+      },
+      "target_git_diff": {
+        "rc": null,
+        "text": "TimeoutExpired"
+      }
+    },
+    {
+      "path": "<PROJECT>/R9_candidate_dcu500",
+      "head": {
+        "rc": 128,
+        "text": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set)."
+      }
+    },
+    {
+      "path": "<PROJECT>/DCU_once_584",
+      "head": {
+        "rc": 128,
+        "text": "fatal: not a git repository (or any parent up to mount point /)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set)."
+      }
+    }
+  ],
+  "target_git_worktree_comparison": {
+    "login_node": "zz-login02",
+    "root": "<PROJECT>/InsightToolkit-5.4.3",
+    "head": "c0880fec8e2589e0899573f409af9c085655420d",
+    "branch": "main",
+    "files": {
+      "Modules/Filtering/ImageIntensity/include/itkVectorRescaleIntensityImageFilter.h": {
+        "tracked_in_head": true,
+        "head_sha256": "7346993bb09caa8fe3c01f3f2f68f692b86bd9d7af1fc8cc465712a0acd95d78",
+        "worktree_sha256": "7346993bb09caa8fe3c01f3f2f68f692b86bd9d7af1fc8cc465712a0acd95d78",
+        "bytes_equal_to_head": true,
+        "last_commit": "835fa75139cb99cdd60f0c999a13d28b786f9cc5|2026-04-01|Initial commit"
+      },
+      "Modules/Filtering/ImageIntensity/include/itkVectorRescaleIntensityImageFilter.hxx": {
+        "tracked_in_head": true,
+        "head_sha256": "7b74cc2c71e2c5b3b5be9f03357f9624a9641f2faeb256047e13a3aaf5e75617",
+        "worktree_sha256": "7b74cc2c71e2c5b3b5be9f03357f9624a9641f2faeb256047e13a3aaf5e75617",
+        "bytes_equal_to_head": true,
+        "last_commit": "835fa75139cb99cdd60f0c999a13d28b786f9cc5|2026-04-01|Initial commit"
+      },
+      "Modules/Filtering/HipImageIntensity/include/itkHipVectorRescaleIntensityImageFilter.h": {
+        "tracked_in_head": true,
+        "head_sha256": "31bb0c054d12e11345e234a4e16c074dfc61ea551c70e3fe2f2482a3ac3a1b42",
+        "worktree_sha256": "bda0f8ebcbff00bf734d165ffe6bfd03e9eda2e7b12e411c8256d5da7917bc1d",
+        "bytes_equal_to_head": false,
+        "last_commit": "2d6e56ae37a445a5ac130f70aeceb0fcc24a6a25|2026-07-14|Migrate HIP backend and remove generated build tree"
+      },
+      "Modules/Filtering/HipImageIntensity/include/itkHipVectorRescaleIntensityImageFilter.hxx": {
+        "tracked_in_head": false,
+        "head_sha256": null,
+        "worktree_sha256": "4956bbfd09bddd04a5710fdda3963118a73347a729e1e0ec257fc44a7a50ba63",
+        "bytes_equal_to_head": false,
+        "last_commit": ""
+      }
+    },
+    "target_staged_changes": ""
+  },
+  "affected_files": [
+    {
+      "path": "InsightToolkit-5.4.3/Modules/Filtering/ImageIntensity/include/itkVectorRescaleIntensityImageFilter.hxx",
+      "sha256_remote_20261208": "7b74cc2c71e2c5b3b5be9f03357f9624a9641f2faeb256047e13a3aaf5e75617",
+      "sha256_archived_payload": "7b74cc2c71e2c5b3b5be9f03357f9624a9641f2faeb256047e13a3aaf5e75617",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": null,
+      "original_job1200764_measurement_sha256": null,
+      "measured_binding_equal_to_1200764": null
+    },
+    {
+      "path": "InsightToolkit-5.4.3/Modules/Filtering/ImageIntensity/include/itkVectorRescaleIntensityImageFilter.h",
+      "sha256_remote_20261208": "7346993bb09caa8fe3c01f3f2f68f692b86bd9d7af1fc8cc465712a0acd95d78",
+      "sha256_archived_payload": "7346993bb09caa8fe3c01f3f2f68f692b86bd9d7af1fc8cc465712a0acd95d78",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": null,
+      "original_job1200764_measurement_sha256": null,
+      "measured_binding_equal_to_1200764": null
+    },
+    {
+      "path": "InsightToolkit-5.4.3/Modules/Filtering/HipImageIntensity/include/itkHipVectorRescaleIntensityImageFilter.hxx",
+      "sha256_remote_20261208": "4956bbfd09bddd04a5710fdda3963118a73347a729e1e0ec257fc44a7a50ba63",
+      "sha256_archived_payload": "4956bbfd09bddd04a5710fdda3963118a73347a729e1e0ec257fc44a7a50ba63",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": null,
+      "original_job1200764_measurement_sha256": null,
+      "measured_binding_equal_to_1200764": null
+    },
+    {
+      "path": "R9_candidate_dcu500/overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+      "sha256_remote_20261208": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+      "sha256_archived_payload": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+      "original_job1200764_measurement_sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/overrides/itkHipVectorRescaleIntensityImageFilter.h",
+      "sha256_remote_20261208": "bc33a43997306b0da3c15c510cfcbe910ee8c4ed9d27d73597a3661aa3e78a3b",
+      "sha256_archived_payload": "bc33a43997306b0da3c15c510cfcbe910ee8c4ed9d27d73597a3661aa3e78a3b",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "bc33a43997306b0da3c15c510cfcbe910ee8c4ed9d27d73597a3661aa3e78a3b",
+      "original_job1200764_measurement_sha256": "bc33a43997306b0da3c15c510cfcbe910ee8c4ed9d27d73597a3661aa3e78a3b",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/cpu_adapters/cpu_part_VectorRescaleIntensityImageFilter.cpp",
+      "sha256_remote_20261208": "55cee32d1376cfcd62542a540616446e5c9e4250c69cf0829b79509d067477fd",
+      "sha256_archived_payload": "55cee32d1376cfcd62542a540616446e5c9e4250c69cf0829b79509d067477fd",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "55cee32d1376cfcd62542a540616446e5c9e4250c69cf0829b79509d067477fd",
+      "original_job1200764_measurement_sha256": "55cee32d1376cfcd62542a540616446e5c9e4250c69cf0829b79509d067477fd",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/legacy_adapters/adapters_part_12.cpp",
+      "sha256_remote_20261208": "7b7d1d4bc7773d8aa751eb38f5d58483d4331ffda33d903db99f091656ddf1ba",
+      "sha256_archived_payload": "7b7d1d4bc7773d8aa751eb38f5d58483d4331ffda33d903db99f091656ddf1ba",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "7b7d1d4bc7773d8aa751eb38f5d58483d4331ffda33d903db99f091656ddf1ba",
+      "original_job1200764_measurement_sha256": "7b7d1d4bc7773d8aa751eb38f5d58483d4331ffda33d903db99f091656ddf1ba",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/src/accuracy_kernels_v7.cpp",
+      "sha256_remote_20261208": "18b4fc4333b2d560eb7637c4a435d7d527bb6b908dcbe7fa1befd06d25bdb639",
+      "sha256_archived_payload": "18b4fc4333b2d560eb7637c4a435d7d527bb6b908dcbe7fa1befd06d25bdb639",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "18b4fc4333b2d560eb7637c4a435d7d527bb6b908dcbe7fa1befd06d25bdb639",
+      "original_job1200764_measurement_sha256": "18b4fc4333b2d560eb7637c4a435d7d527bb6b908dcbe7fa1befd06d25bdb639",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/src/kernel_manager_v7.cpp",
+      "sha256_remote_20261208": "c01dd1f294a01edc9ff61f881f61831a43a1b4361c5cfcccd203a7e9897d6602",
+      "sha256_archived_payload": "c01dd1f294a01edc9ff61f881f61831a43a1b4361c5cfcccd203a7e9897d6602",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "c01dd1f294a01edc9ff61f881f61831a43a1b4361c5cfcccd203a7e9897d6602",
+      "original_job1200764_measurement_sha256": "c01dd1f294a01edc9ff61f881f61831a43a1b4361c5cfcccd203a7e9897d6602",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/CMakeLists.txt",
+      "sha256_remote_20261208": "a98d6ac7f0347466cbccb6113b60150f4d8e034ba786fa2e6145f81d64a4402f",
+      "sha256_archived_payload": "a98d6ac7f0347466cbccb6113b60150f4d8e034ba786fa2e6145f81d64a4402f",
+      "archive_blob_matches_live": true,
+      "measurement_sha256": "a98d6ac7f0347466cbccb6113b60150f4d8e034ba786fa2e6145f81d64a4402f",
+      "original_job1200764_measurement_sha256": "a98d6ac7f0347466cbccb6113b60150f4d8e034ba786fa2e6145f81d64a4402f",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "DCU_once_584/once584.py",
+      "sha256_remote_20261208": "bdaa6558f7077d7846b406f9de5eb9ceb1b00bb15a979781b2aa3bc98d03ab8a",
+      "sha256_archived_payload": null,
+      "archive_blob_matches_live": null,
+      "measurement_sha256": null,
+      "original_job1200764_measurement_sha256": null,
+      "measured_binding_equal_to_1200764": null
+    },
+    {
+      "path": "DCU_once_584/run_584_once.sh",
+      "sha256_remote_20261208": "c1c388b571cb32fd136b0141ba01cce2339c12aa90e33f19424afd948e7aad8f",
+      "sha256_archived_payload": null,
+      "archive_blob_matches_live": null,
+      "measurement_sha256": null,
+      "original_job1200764_measurement_sha256": null,
+      "measured_binding_equal_to_1200764": null
+    },
+    {
+      "path": "R9_candidate_dcu500/build-off/dcu_off_on_bench",
+      "sha256_remote_20261208": "9569c3b0360b93b249bc5ee2b7a4445a1e49991a482d08e74f7a8cf28585268e",
+      "sha256_archived_payload": null,
+      "archive_blob_matches_live": null,
+      "measurement_sha256": "9569c3b0360b93b249bc5ee2b7a4445a1e49991a482d08e74f7a8cf28585268e",
+      "original_job1200764_measurement_sha256": "9569c3b0360b93b249bc5ee2b7a4445a1e49991a482d08e74f7a8cf28585268e",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/build-on/dcu_off_on_bench",
+      "sha256_remote_20261208": "9fa7a8816f18affa84ed85e3db2ef25470a1517eae135f95313369a240fc874e",
+      "sha256_archived_payload": null,
+      "archive_blob_matches_live": null,
+      "measurement_sha256": "9fa7a8816f18affa84ed85e3db2ef25470a1517eae135f95313369a240fc874e",
+      "original_job1200764_measurement_sha256": "9fa7a8816f18affa84ed85e3db2ef25470a1517eae135f95313369a240fc874e",
+      "measured_binding_equal_to_1200764": true
+    },
+    {
+      "path": "R9_candidate_dcu500/build-off/cpu_reference_bench",
+      "sha256_remote_20261208": "ed8e9d74ea9c28bf562a5201a830b45f2de88336160649f88da36e20dbe72234",
+      "sha256_archived_payload": null,
+      "archive_blob_matches_live": null,
+      "measurement_sha256": "ed8e9d74ea9c28bf562a5201a830b45f2de88336160649f88da36e20dbe72234",
+      "original_job1200764_measurement_sha256": "ed8e9d74ea9c28bf562a5201a830b45f2de88336160649f88da36e20dbe72234",
+      "measured_binding_equal_to_1200764": true
+    }
+  ],
+  "live_dual_node_agreement": true,
+  "runner_binding": {
+    "<PROJECT>/DCU_once_584/once584.py": "bdaa6558f7077d7846b406f9de5eb9ceb1b00bb15a979781b2aa3bc98d03ab8a",
+    "<PROJECT>/DCU_once_584/run_584_once.sh": "c1c388b571cb32fd136b0141ba01cce2339c12aa90e33f19424afd948e7aad8f"
+  },
+  "metrics_verified_by_existing_analyzer": true
+}

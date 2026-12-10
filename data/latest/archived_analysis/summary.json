@@ -1,0 +1,135 @@
+{
+  "timing": {
+    "cpu": {
+      "n": 3,
+      "mean_ms": 5.195057666666666,
+      "median_ms": 5.200181,
+      "sd_ms": 0.012051490917447973,
+      "min_ms": 5.181291,
+      "max_ms": 5.203701,
+      "p95_ms_linear_descriptive": 5.203348999999999
+    },
+    "off": {
+      "n": 3,
+      "mean_ms": 2.9298306666666667,
+      "median_ms": 2.929397,
+      "sd_ms": 0.0019176366531054039,
+      "min_ms": 2.928167,
+      "max_ms": 2.931928,
+      "p95_ms_linear_descriptive": 2.9316749
+    },
+    "on": {
+      "n": 3,
+      "mean_ms": 0.3125483333333333,
+      "median_ms": 0.296072,
+      "sd_ms": 0.028660042748281683,
+      "min_ms": 0.295931,
+      "max_ms": 0.345642,
+      "p95_ms_linear_descriptive": 0.340685
+    }
+  },
+  "speedup": {
+    "cpu_off": 1.7731597002420616,
+    "off_on": 9.374008286718322,
+    "cpu_on": 16.62161372374406
+  },
+  "phases": {
+    "off": {
+      "timed_initial_sync_and_invalidation_ms": 0.0009833333333333335,
+      "timed_update_and_sync_ms": 2.740499333333333,
+      "timed_download_and_sync_ms": 0.187988
+    },
+    "on": {
+      "timed_initial_sync_and_invalidation_ms": 0.0010033333333333333,
+      "timed_update_and_sync_ms": 0.12332033333333334,
+      "timed_download_and_sync_ms": 0.18795466666666666
+    }
+  },
+  "correctness": {
+    "batch_01": {
+      "cpu64_off": {
+        "components": 2097152,
+        "paired_finite": 2097152,
+        "reference_nan": 0,
+        "candidate_nan": 0,
+        "reference_inf": 0,
+        "candidate_inf": 0,
+        "max_abs": 2.973090151847657e-08,
+        "mean_abs": 7.471997909235438e-09,
+        "rmse": 1.0978143067669186e-08,
+        "relative_l2": 2.64683370989213e-08,
+        "n_abs_gt_1e_5": 0,
+        "pass": true
+      },
+      "cpu64_on": {
+        "components": 2097152,
+        "paired_finite": 2097152,
+        "reference_nan": 0,
+        "candidate_nan": 0,
+        "reference_inf": 0,
+        "candidate_inf": 0,
+        "max_abs": 2.973090151847657e-08,
+        "mean_abs": 7.471997909235438e-09,
+        "rmse": 1.0978143067669186e-08,
+        "relative_l2": 2.64683370989213e-08,
+        "n_abs_gt_1e_5": 0,
+        "pass": true
+      },
+      "off_on": {
+        "components": 2097152,
+        "paired_finite": 2097152,
+        "reference_nan": 0,
+        "candidate_nan": 0,
+        "reference_inf": 0,
+        "candidate_inf": 0,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0,
+        "n_abs_gt_1e_5": 0,
+        "pass": true
+      },
+      "cpu32_off": {
+        "components": 2097152,
+        "paired_finite": 2097152,
+        "reference_nan": 0,
+        "candidate_nan": 0,
+        "reference_inf": 0,
+        "candidate_inf": 0,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0,
+        "n_abs_gt_1e_5": 0,
+        "pass": true
+      },
+      "cpu32_on": {
+        "components": 2097152,
+        "paired_finite": 2097152,
+        "reference_nan": 0,
+        "candidate_nan": 0,
+        "reference_inf": 0,
+        "candidate_inf": 0,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0,
+        "n_abs_gt_1e_5": 0,
+        "pass": true
+      }
+    }
+  },
+  "launch_counts": {
+    "off": [
+      2,
+      2,
+      2
+    ],
+    "on": [
+      3,
+      3,
+      3
+    ]
+  },
+  "one_thread": null
+}

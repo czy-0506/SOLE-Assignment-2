@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "functions_accounted": 584,
+  "whole_rounds": 1,
+  "counts": {
+    "functions": 584,
+    "numerical_measured": 538,
+    "skipped": 46,
+    "failed": 0,
+    "source_mixed_implemented": 369,
+    "source_dcu_implemented": 575,
+    "mixed_effective": 361,
+    "on_off_error_le_1e5": 538,
+    "mixed_speedup_gt1": 306,
+    "dcu_speedup_gt1": 500,
+    "qualified": 306,
+    "actual_mixed_qualified": 219,
+    "engineering_qualified": 154,
+    "cpu_off_max_abs_le_1e5": 259,
+    "cpu_off_max_abs_gt_1e5": 19,
+    "cpu_off_max_abs_unconfirmed_or_missing": 260,
+    "cpu_on_max_abs_le_1e5": 259,
+    "cpu_on_max_abs_gt_1e5": 19,
+    "cpu_on_max_abs_unconfirmed_or_missing": 260
+  },
+  "utc": "2026-12-07T14:23:28.981034+00:00",
+  "workbook": "<PROJECT>/DCU_once_584/results/once584_20261207_205738_8bed2a/DCU_584_单轮测试结果.xlsx",
+  "original_artifacts_hash_verified_unchanged": true,
+  "independent_audit": "PASS"
+}

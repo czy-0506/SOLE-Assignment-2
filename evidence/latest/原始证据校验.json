@@ -1,0 +1,78 @@
+{
+  "batch_01/off.f64": {
+    "original_sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/off.hiprtc.jsonl": {
+    "original_sha256": "c7073fe9af8b2d1ebdcc3724ccaaafe80ee4b9d4dbfc1c3fd6c89aec0dfff9ce",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/off.json": {
+    "original_sha256": "f43ed2dfa838cefe57b05fceb38c0e83098e6638e4c47fdcac81e8b9c5036478",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/off.log": {
+    "original_sha256": "fdec28a369d34c7f3a05acb9cc1c9cf00a3fa148aad061aa466d2449864dd64a",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/on.f64": {
+    "original_sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/on.hiprtc.jsonl": {
+    "original_sha256": "aeff0568db486b5248dbe14ee9cebcc59641feb8735517062f038e4ffd17e9bf",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/on.json": {
+    "original_sha256": "8a01cc2de3a28ab070e114d7bbcd37674a4043f8a965e7df0275d18a03cd54a6",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/on.log": {
+    "original_sha256": "6a57a98e5df9ec7e6619498711ed3904a0b4c125ed1cada2106bdc8d298f782c",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/paired_timing.json": {
+    "original_sha256": "2d987b443873a0ab83c4c4bc1fdd0ea9e1722d7f6229ec5d30d0c2f39d491061",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/precision_evidence.json": {
+    "original_sha256": "8459b9701ceea8ab7a10b50d54a727670b61f8444c0f7db296f9c20752452ae9",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "batch_01/result.json": {
+    "original_sha256": "439d498b02016ee08ac8e013cd95316245f9c3015f6ecef1c5ff735c4f69a354",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "cpu/cpu.f64": {
+    "original_sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "cpu/cpu.json": {
+    "original_sha256": "612f2b639b2f94e9c75a465d15c20ef818ac0b8d775929b713b26ceec9ca80fc",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "cpu/cpu.log": {
+    "original_sha256": "d7a94e0ef66b3beee8fd6490f95f38e92dc1e9fe8d012dc97c92d816430ceafe",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "reference/reference.f64": {
+    "original_sha256": "25b11c41e3903f0ad6774511c682562b0b5c2e2e51cf28154076d690bf7ab8ef",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "reference/reference.f64.original_reference.f64": {
+    "original_sha256": "25b11c41e3903f0ad6774511c682562b0b5c2e2e51cf28154076d690bf7ab8ef",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "reference/reference.json": {
+    "original_sha256": "47f3e3c8dd019826cc9a05ca0541c27279813671e15fe1559b41fba16bbdcdc6",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "reference/reference.log": {
+    "original_sha256": "e16bf88d5889c6eac8b1abacce204ceb1a044965475d891ef8a76f9696f6cabc",
+    "downloaded_from_both_nodes_and_equal": true
+  },
+  "result.json": {
+    "original_sha256": "ad583388d3b1b9b3d218ae017cb6c8764ed9e68aa4cc333ae67d3bfe058fd1fd",
+    "downloaded_from_both_nodes_and_equal": true
+  }
+}

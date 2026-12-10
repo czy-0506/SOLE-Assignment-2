@@ -1,0 +1,170 @@
+{
+  "design_record": {
+    "status": "LOCAL_CANDIDATE_NOT_DEPLOYED",
+    "native_samples": 0,
+    "hardware_validated": false
+  },
+  "vector_files": [
+    {
+      "path": "src/accuracy_kernels_v7.cpp",
+      "candidate": "vector_rescale_parallel_candidate.cpp",
+      "before_sha256": "1354e37ba5413d4b546718b7b37549b7d519647cb8ac9d3b85ff8e1262bb1b85",
+      "after_sha256": "3f43837c5429e1df1a1936f04402dc44f3932868faa3a9b7c42678c1a68e241c",
+      "original_external_source": null
+    },
+    {
+      "path": "overrides/itkHipVectorRescaleIntensityImageFilter.h",
+      "candidate": "vector_rescale_parallel_header_candidate.h",
+      "before_sha256": "bda0f8ebcbff00bf734d165ffe6bfd03e9eda2e7b12e411c8256d5da7917bc1d",
+      "after_sha256": "bc33a43997306b0da3c15c510cfcbe910ee8c4ed9d27d73597a3661aa3e78a3b",
+      "original_external_source": null
+    },
+    {
+      "path": "overrides/itkHipVectorRescaleIntensityImageFilter.hxx",
+      "candidate": "vector_rescale_parallel_header_candidate.hxx",
+      "before_sha256": "edef39bc1a7d1fdb3f846cb565aeb78843d3b2d22c548624b4aea007fc11c383",
+      "after_sha256": "5372f254010bcd0a0cc62ad200ff2db388830c1427131c8a379c04fe5247b44c",
+      "original_external_source": null
+    }
+  ],
+  "build_job": "1016102",
+  "build_submit_utc": "2026-11-02T06:13:19.789577+00:00",
+  "measurement_job": "1016498",
+  "historical_complete_outputs": [
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 1,
+      "mode": "cpu",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_01/cpu.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 1,
+      "mode": "off",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_01/off.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 1,
+      "mode": "on",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_01/on.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 2,
+      "mode": "cpu",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_02/cpu.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 2,
+      "mode": "off",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_02/off.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 2,
+      "mode": "on",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_02/on.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 3,
+      "mode": "cpu",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_03/cpu.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 3,
+      "mode": "off",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_03/off.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 3,
+      "mode": "on",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_03/on.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 4,
+      "mode": "cpu",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_04/cpu.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 4,
+      "mode": "off",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_04/off.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 4,
+      "mode": "on",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_04/on.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 5,
+      "mode": "cpu",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_05/cpu.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 5,
+      "mode": "off",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_05/off.json"
+    },
+    {
+      "function": "VectorRescaleIntensityImageFilter",
+      "round": 5,
+      "mode": "on",
+      "complete_values": 2097152,
+      "max_abs_vs_independent_unrounded_Double": 2.973090151847657e-08,
+      "sha256": "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19",
+      "evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_05/on.json"
+    }
+  ]
+}

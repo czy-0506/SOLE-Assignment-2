@@ -1,0 +1,61 @@
+{
+  "function": "VectorRescaleIntensityImageFilter",
+  "N": 100,
+  "source_fingerprint": "ed9359deaaa549125c6293548207758fc8f06b0d0287551caff366fb5dd1ad40",
+  "outcome_status": "ACCEPTANCE_EVALUATED",
+  "counts": {
+    "execution_ok": 100,
+    "error_ok": 100,
+    "correctness_ok": 100,
+    "actual_mixed": 100,
+    "actual_dcu": 100,
+    "mixed_ok": 100,
+    "dcu_ok": 100
+  },
+  "totals_ms": {
+    "cpu": 473.551933,
+    "off": 303.203448,
+    "on": 41.037136
+  },
+  "mixed_accepted": true,
+  "dcu_accepted": true,
+  "mixed_total_speedup": 7.388513857302322,
+  "dcu_total_speedup": 1.5618289835543033,
+  "groups_executed": 100,
+  "totals_complete": true,
+  "valid_timing_groups": {
+    "cpu": 100,
+    "off": 100,
+    "on": 100
+  },
+  "max_error": 0.0,
+  "preflight_seconds": 0.762234087,
+  "common_warmup_seconds": 15.891726433,
+  "sum_formal_group_seconds": 76.896855794,
+  "reference_max_errors": {
+    "cpu": 2.973090151847657e-08,
+    "off": 2.973090151847657e-08,
+    "on": 2.973090151847657e-08
+  },
+  "mixed_failed_groups": [],
+  "dcu_failed_groups": [],
+  "baseline_control": {
+    "comparison": "current vs preserved historical complete outputs; old timings are never new samples",
+    "historical_case_comparison_status": "SAME_CASE_CONTROL",
+    "max_abs": {
+      "cpu": 0.0,
+      "off": 0.0
+    },
+    "required_unchanged_modes": [
+      "cpu",
+      "off"
+    ],
+    "independent_reference_only_modes": [],
+    "exemption_evidence": null,
+    "independent_reference_ok": true,
+    "passed": true
+  },
+  "legacy_compatibility": "PASS",
+  "native_session_completion_verified": true,
+  "formal_groups_entered": true
+}

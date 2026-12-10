@@ -1,0 +1,200 @@
+{
+  "verified": true,
+  "changes": [
+    {
+      "program_index": 0,
+      "entry_points": [
+        "StructuredUnaryIntensity"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "StructuredUnaryIntensity": [
+          [
+            "operation",
+            3
+          ],
+          [
+            "selector",
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "VectorRescaleApplyV7Vector4"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "VectorRescaleApplyV7Vector4": []
+      }
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "StructuredUnaryIntensityV7Vector4"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "StructuredUnaryIntensityV7Vector4": [
+          [
+            "operation",
+            3
+          ],
+          [
+            "selector",
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "MagnitudePhaseToComplex"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "MagnitudePhaseToComplex": []
+      }
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "VectorRescaleApply"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "VectorRescaleApply": []
+      }
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "VectorRescaleFindFactor"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "VectorRescaleFindFactor": []
+      }
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "MagnitudePhaseToComplexV7Vector4"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "MagnitudePhaseToComplexV7Vector4": []
+      }
+    }
+  ],
+  "off_programs": 1,
+  "on_programs": 1,
+  "preprocessor": "/usr/bin/c++",
+  "preprocessing_errors": [],
+  "evidence_level": "reviewed_source_policy+timed_program_source_and_entry+runtime_scalar_dispatch; not_ISA",
+  "source_policy_verified": true,
+  "data_regime_evidence": {
+    "case_id": "5f11561a09ec1ed5cc8cb39201714cc693bb1daf0f829723a3b868f2caadb28a",
+    "fp32_sites": 1048576,
+    "nontrivial_fp32_sites": 1048576,
+    "scope": "Original complete finite integer image. Vector all quarter-integer squared norms exactFloat; Double globalmaximum/root/scale unchanged. Scalar original trueFloat mapping persists and exactFloat extrema added, original Double scale/shift unchanged. MinimumMaximum no reviewed precision switch; DCU-only current goal, mixed remains pending."
+  },
+  "host_precision_verified": false,
+  "executed_precision_changes": [
+    {
+      "program_index": 0,
+      "entry_points": [
+        "VectorRescaleApplyV7Vector4"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "VectorRescaleApplyV7Vector4": []
+      },
+      "launched_entry_points": [
+        "VectorRescaleApplyV7Vector4"
+      ],
+      "runtime_dispatch_verified": true
+    },
+    {
+      "program_index": 0,
+      "entry_points": [
+        "VectorRescaleFindFactor"
+      ],
+      "off_source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+      "on_source_sha256": "3f6ea1e65263787d428cfa9990dcbae788d13d400d273b000d5f8165ac7b4733",
+      "token": "COMPUTETYPE",
+      "off": "double",
+      "on": "float",
+      "same_body": false,
+      "off_source_fnv": "dfa8f7cd0b0aa999",
+      "on_source_fnv": "8d30c91bcf73ccdb",
+      "runtime_controls": {
+        "VectorRescaleFindFactor": []
+      },
+      "launched_entry_points": [
+        "VectorRescaleFindFactor"
+      ],
+      "runtime_dispatch_verified": true
+    }
+  ],
+  "rejected_runtime_dispatches": []
+}

@@ -1,0 +1,18 @@
+{
+  "tag": "v5.4.3",
+  "peeled_commit": "0913f2a962d28eb5725a50a17304c4652ca6cfdc",
+  "files": {
+    "itkVectorRescaleIntensityImageFilter.h": {
+      "upstream_sha256": "7346993bb09caa8fe3c01f3f2f68f692b86bd9d7af1fc8cc465712a0acd95d78",
+      "archived_cpu_sha256": "7346993bb09caa8fe3c01f3f2f68f692b86bd9d7af1fc8cc465712a0acd95d78",
+      "exact_bytes": true,
+      "equal_text_normalized": true
+    },
+    "itkVectorRescaleIntensityImageFilter.hxx": {
+      "upstream_sha256": "7b74cc2c71e2c5b3b5be9f03357f9624a9641f2faeb256047e13a3aaf5e75617",
+      "archived_cpu_sha256": "7b74cc2c71e2c5b3b5be9f03357f9624a9641f2faeb256047e13a3aaf5e75617",
+      "exact_bytes": true,
+      "equal_text_normalized": true
+    }
+  }
+}

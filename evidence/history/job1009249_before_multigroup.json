@@ -1,0 +1,113 @@
+{
+  "function": "VectorRescaleIntensityImageFilter",
+  "row": {
+    "id": 205,
+    "function": "VectorRescaleIntensityImageFilter",
+    "module": "Filtering/ImageIntensity",
+    "arm300": false,
+    "arm471": true,
+    "job": "1009249",
+    "round": 1,
+    "fingerprint": "b5dee974ab32c46ceada0d00b32e79f0fff89aa506bb4a0791b83ab05d1f2df8",
+    "inputs": "BrainProtonDensity1024.png；来源=<YYB>/R9/testdata/images/BrainProtonDensity1024.png SHA256=d65771b493ed57741a40f829ffad2df981bc579206feab8deccdbc41cc1c7a1e；尺寸/对象=[1024, 1024]",
+    "parameters": "{\"arm_cpp_configuration\": \"auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);\", \"configuration_correction\": \"Complete original vector rescaling with parallel maximum-norm reduction; OFF retains original FP64 arithmetic, ON uses FP32 local norm/max and retains FP64 scale and final mapping\", \"input_kind\": \"nonconstant_vector_png_and_half_png\", \"precision_policy\": \"float32_float64\"}；driver_radius=0；CPU线程=4；单路径1 DCU",
+    "cpu_source": "<YYB>/R9/cpu_adapters/cpu_part_VectorRescaleIntensityImageFilter.cpp；CPU float32；关混精；每轮3次算术均值",
+    "reference_source": "同名CPU double候选，尚未批准；<YYB>/R9/cpu_adapters/cpu_part_VectorRescaleIntensityImageFilter.cpp",
+    "cpu_ms": 5.181138333333333,
+    "off_ms": 3.053912,
+    "on_ms": 3.0215186666666667,
+    "mixed_speedup": 1.0107208781103012,
+    "dcu_speedup": 1.696557835763877,
+    "error": 0.0,
+    "qualified": true,
+    "triple": true,
+    "off_reference_error": null,
+    "on_reference_error": null,
+    "candidate_off_reference_error": 2.973090151847657e-08,
+    "candidate_on_reference_error": 2.973090151847657e-08,
+    "reference_state": "参考契约未评审",
+    "source_mixed": "已做混合精度",
+    "effective_mixed": true,
+    "source_dcu": true,
+    "dcu_completeness": "同名数值路径已验收",
+    "benchmark": "完整CPU/OFF/ON记录",
+    "reason": "指标已达标；仍缺真实混精执行/参考正确性证据",
+    "mp_feasibility": "可行（已有执行证据）",
+    "dcu_feasibility": "可行（已有数值路径）",
+    "restrictions": [],
+    "restriction_basis": "无已证实的不适用结论；未实施/失败/不快不等于不能改造",
+    "source_evidence": "<YYB>/R9/legacy_adapters/adapters_generated.h:92\n<YYB>/R9/legacy_adapters/adapters_generated.h:321\n<YYB>/R9/legacy_adapters/adapters_part_12.cpp:79",
+    "pair_evidence": "<YYB>/results/R9_584x5_20261031_224118_895a7f/cases/VectorRescaleIntensityImageFilter/round_01/paired.json",
+    "priority": "P0 正确性/语义/benchmark",
+    "mixed_task": "",
+    "dcu_task": "",
+    "benchmark_task": "",
+    "correctness_task": "审查独立数值参考契约与同名语义，核验完整输出；不以ON/OFF相等代替正确性",
+    "timing_lower_ms": 11.256568999999999,
+    "estimated_group_tier": "待预跑完整经过时间判定100或20组",
+    "raw_output_100_GiB": 4.6875,
+    "proposed_locations": "<YYB>/R9/legacy_adapters/adapters_generated.h:92\n<YYB>/R9/legacy_adapters/adapters_generated.h:321\n<YYB>/R9/legacy_adapters/adapters_part_12.cpp:79",
+    "shared_scope_basis": "按相同kernel/头文件调用与执行轨迹确定；不能按模块名称直接扩大范围",
+    "current_status": "INDICATOR_QUALIFIED",
+    "notes": "",
+    "stable_status": "未按本次20/100组单次协议验证，历史五轮不折算N/N",
+    "baseline_source_archive": "<YYB>/results/R9_phase2_approved_20261101_ncc3x3_v1/rollback/legacy_adapters/adapters_generated.h:92\n<YYB>/results/R9_phase2_approved_20261101_ncc3x3_v1/rollback/legacy_adapters/adapters_generated.h:321\n<YYB>/results/R9_phase2_approved_20261101_ncc3x3_v1/rollback/legacy_adapters/adapters_part_12.cpp:79",
+    "cpu_reference_review": null,
+    "current_reference_note": "本次未增加N组样本；CPU/参考补查见独立记录"
+  },
+  "recipe": {
+    "parameters": {
+      "arm_cpp_configuration": "auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);",
+      "input_kind": "nonconstant_vector_png_and_half_png",
+      "precision_policy": "float32_float64",
+      "configuration_correction": "Complete original vector rescaling with parallel maximum-norm reduction; OFF retains original FP64 arithmetic, ON uses FP32 local norm/max and retains FP64 scale and final mapping"
+    },
+    "template_arguments": "VectorImage,VectorImage",
+    "cpp_setup": "auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);",
+    "input_binding": "",
+    "extra_includes": "",
+    "expected_shape": [
+      1024,
+      1024
+    ],
+    "reference_source": "送测/src/precision_fill_construct3.inc",
+    "reference_sha256": "430fcb90e3459dd1c06e3d81a3a673f604ec694f7a2f3473e5890b9963021f78"
+  },
+  "case": {
+    "function": "VectorRescaleIntensityImageFilter",
+    "module": "Filtering/ImageIntensity",
+    "operator": "VectorRescaleIntensityImageFilter",
+    "arm_bench": "",
+    "arm_kind": "",
+    "arm_mixed": true,
+    "arm_delivery": false,
+    "profile": "dcu_complex_fixture_v5",
+    "adapter_family": "configured_complex_fixture",
+    "parameters": {
+      "arm_cpp_configuration": "auto field=dcuarm::vector_from_scalar<T>(input);filter->SetInput(field);filter->SetOutputMaximumMagnitude(1);",
+      "input_kind": "nonconstant_vector_png_and_half_png",
+      "precision_policy": "float32_float64",
+      "configuration_correction": "Complete original vector rescaling with parallel maximum-norm reduction; OFF retains original FP64 arithmetic, ON uses FP32 local norm/max and retains FP64 scale and final mapping"
+    },
+    "input_files": [
+      {
+        "path": "BrainProtonDensity1024.png",
+        "sha256": "d65771b493ed57741a40f829ffad2df981bc579206feab8deccdbc41cc1c7a1e",
+        "source": "testdata/images/BrainProtonDensity1024.png"
+      }
+    ],
+    "expected_shape": [
+      1024,
+      1024
+    ],
+    "warmups": 1,
+    "runs": 3,
+    "reference_source": "送测/src/precision_fill_construct3.inc",
+    "reference_sha256": "430fcb90e3459dd1c06e3d81a3a673f604ec694f7a2f3473e5890b9963021f78",
+    "reference_note": "",
+    "coverage_note": "native adapter must preserve actual ARM object/registration/complex setup",
+    "ARM_reference_warmups": 1,
+    "ARM_reference_runs": 3,
+    "pinned_reference_arm_delivery": false
+  }
+}

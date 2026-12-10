@@ -1,0 +1,54 @@
+{
+  "job": "1016498",
+  "timing": {
+    "cpu": {
+      "n": 100,
+      "mean_ms": 4.73551933,
+      "median_ms": 4.6230765,
+      "sd_ms": 0.19770647616079834,
+      "min_ms": 4.598615,
+      "max_ms": 5.216263,
+      "p95_ms_linear_descriptive": 5.0832345000000005
+    },
+    "off": {
+      "n": 100,
+      "mean_ms": 3.03203448,
+      "median_ms": 3.0202625000000003,
+      "sd_ms": 0.07864726689433711,
+      "min_ms": 3.011973,
+      "max_ms": 3.801674,
+      "p95_ms_linear_descriptive": 3.0649764999999998
+    },
+    "on": {
+      "n": 100,
+      "mean_ms": 0.41037136,
+      "median_ms": 0.39122049999999997,
+      "sd_ms": 0.028573931438090328,
+      "min_ms": 0.380836,
+      "max_ms": 0.479387,
+      "p95_ms_linear_descriptive": 0.4765045
+    }
+  },
+  "speedup": {
+    "cpu_off": 1.561828983554303,
+    "off_on": 7.388513857302322,
+    "cpu_on": 11.539595087727369
+  },
+  "phase_means": {
+    "off": {
+      "timed_initial_sync_and_invalidation_ms": 0.00125,
+      "timed_update_and_sync_ms": 2.83509059,
+      "timed_download_and_sync_ms": 0.19540129
+    },
+    "on": {
+      "timed_initial_sync_and_invalidation_ms": 0.0011914,
+      "timed_update_and_sync_ms": 0.22134347,
+      "timed_download_and_sync_ms": 0.18745967
+    }
+  },
+  "groups_both_speedups_gt1": 100,
+  "archived_output_hashes": [
+    "94be3447c6c99769b3bc18833752a0fee05e9beafb52f7ce85a4fa79c42aec19"
+  ],
+  "native_evidence": "100 single samples per path from one Slurm job; phase timings from archived native measurements"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "itkHipKernel.hip",
+    "source_sha256": "d0f57ac99cfa37fceddee5d671e5cef589381154e485329437af9fc2cc044b92",
+    "relevant_defines": [
+      "#define InComponentType float",
+      "#define OutPixelType float",
+      "#define COMPUTETYPE double",
+      "#define V7_MIXED_CORRECTED 0",
+      "#define V8_VECTOR_WIDTH 4",
+      "#define COMPUTETYPE double"
+    ]
+  }
+]
